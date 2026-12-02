@@ -27,6 +27,22 @@ faq:
         a: The layout, theme, and settings you pick in the app are saved to storage that the app and the keyboard share. With Full Access off, the keyboard cannot read that storage, so your settings never reach it and it runs with the defaults. <strong>What you type is never sent anywhere.</strong>
       - q: I changed a setting but the keyboard did not change
         a: First check that Allow Full Access is on. If it is, close the keyboard and open it again — the new setting is picked up the next time the keyboard opens.
+  - label: Finding a setting
+    items:
+      - q: I can't find the setting I want
+        a: Tap <strong>AI Search</strong> (Search features on devices without Apple Intelligence) in the tab bar at the bottom of the app and describe what you want, such as “turn off the toolbar”. It gathers just those settings and lets you change them right there. On iOS 26 or later you can also ask Siri, <strong>“Find a feature in HanKey”</strong>, or type a feature name like “keyboard height” in Home Screen search.
+      - q: How do I change the keyboard height?
+        a: Go to <strong>Settings ＞ Display ＞ Keyboard ＞ Keyboard Size</strong> and adjust the height and the four margins while watching the preview.
+      - q: How do I turn off key vibration or key sounds?
+        a: Go to <strong>Settings ＞ General ＞ Sound & Haptics</strong> and change Key Haptics (vibration) and Key Sound. The letter bubble that pops up on a key press is Key Popup Effect, in the same place.
+      - q: How do I turn off word or emoji suggestions?
+        a: Use Use Word Suggestions and Emoji Suggestions under <strong>Settings ＞ Display ＞ Suggestions</strong>.
+      - q: How do I hide the toolbar or number row above the keyboard?
+        a: Turn off Use Top Toolbar and Use Top Number Row under <strong>Settings ＞ Display ＞ Top Bar</strong>.
+      - q: How do I change the English layout or auto-capitalization?
+        a: Under <strong>Settings ＞ Language ＞ English</strong>, pick the English keyboard (QWERTY, QWERTZ, AZERTY, Dvorak, or English 10-key) and set Auto-Capitalization.
+      - q: How do I swipe down on the space bar to hide the keyboard?
+        a: Turn on <strong>Settings ＞ Gestures ＞ Space Bar ＞ Swipe Down on Space Bar to Dismiss</strong>.
   - label: Layouts and typing
     items:
       - q: How do I change the Korean layout?
@@ -36,9 +52,9 @@ faq:
       - q: Can I put my own text on a key?
         a: Yes. Use the <strong>Secondary keys</strong> tab to assign characters or phrases to individual keys. They appear on a long press or a downward swipe.
       - q: How do I clear learned word suggestions?
-        a: Go to <strong>Settings ＞ Common · Suggestions ＞ Reset learned word suggestions</strong>. This clears both frequently used words and next-word predictions, and cannot be undone.
+        a: Go to <strong>Settings ＞ Display ＞ Suggestions ＞ Reset Learned Suggestions</strong>. This clears both frequently used words and next-word predictions, and cannot be undone.
       - q: How do I move the cursor?
-        a: Turn on <strong>Settings ＞ Common · Gestures ＞ Move cursor by swiping the whole keyboard</strong>, then swipe left or right anywhere on the keyboard. While this is on, swiping a single key left or right for compound vowels is unavailable — the two gestures share the same axis.
+        a: In <strong>Settings ＞ Gestures ＞ Move Cursor ＞ Keyboard Swipe</strong>, choose cursor movement. You can then slide across the whole keyboard to move the cursor. While it is on, swiping left or right on a key for compound vowels is unavailable.
   - label: HanKey Pro
     items:
       - q: What does Pro unlock?
